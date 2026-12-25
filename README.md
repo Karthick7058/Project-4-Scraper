@@ -1,7 +1,3 @@
-# Project-4-Scraper
-Scraper Using Python.
-
-
 # Quote Scraper
 
 Collects the text, author and tags of each quote into `quotes.json` and `quotes.txt`,
